@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.8
-      - run: unzip -o knybreath-project.zip
+      - run: unzip -o knybetter-project.zip
       - run: gradle build
       - uses: actions/upload-artifact@v4
         with:
